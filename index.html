@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Guide to Orange Isle</title>
+<link href="https://fonts.font.im/css?family=Roboto+Slab" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-enter">
+
+<!-- ========== 顶部导航 ========== -->
+<header class="navbar">
+  <div class="logo">
+    <span></span> A Guide to Orange Isle Changsha
+  </div>
+    <!-- 搜索栏 -->
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search...">
+    <button type="button" onclick="searchSite()">🔍</button>
+    <div id="searchResults" class="search-results"></div>
+  </div>
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="landscape.html">Landscape</a>
+    <a href="nature.html">Nature</a>
+    <a href="strategy.html">Strategy</a>
+    <a href="contact.html">Contact us</a>
+  </nav>
+</header>
+
+<!-- ========== Hero 大图 ========== -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Orange Isle</h1>
+    <p>Somewhere the Wind of the Xiang River and the Sunlight Fall</p>
+  </div>
+
+  <div class="filter-bar">
+    <div class="filter-item">
+      <span class="label">Interests</span>
+      <span class="value">Sightseeing / Dining / Hiking</span>
+    </div>
+    <div class="filter-item">
+      <span class="label">Location</span>
+      <span class="value">Yuelu District, Changsha City</span>
+    </div>
+    <div class="filter-item">
+      <span class="label">Time</span>
+      <span class="value">Any time</span>
+    </div>
+    <div class="filter-item">
+      <span class="label">Budget</span>
+      <span class="value">$100 - $1000</span>
+    </div>
+    <a href="#poem" class="back-btn">Explore</a>
+  </div>
+</section>
+
+<!-- ========== 诗句区 ========== -->
+<section class="poem-section" id="poem">
+  <h2>Northward flows the Xiang River, by the head of Orange Isle.</h2>
+  <div class="dot"></div>
+</section>
+
+<!-- ========== 三卡片区 ========== -->
+<section class="cards-section">
+  <div class="cards-text">
+    <p class="eyebrow">Explore the beauty of nature</p>
+    <h3>Not just any boring scenery.</h3>
+    <p>We are committed to leading more people to appreciate the beauty of Changsha.</p>
+    <a href="landscape.html">
+  <button class="back-btn">Learn More</button>
+</a>
+</div>
+
+<div class="cards-grid">
+  <a href="nature.html" class="card">
+    <img src="assets/1.webp" alt="Orange Isle">
+    <div class="card-info">
+      <h4>Orange Isle</h4>
+      <p>Where history meets the skyline of Changsha</p>
+    </div>
+  </a>
+
+  <a href="nature.html" class="card">
+    <img src="assets/2.webp" alt="Xiang River">
+    <div class="card-info">
+      <h4>Xiang River</h4>
+      <p>The river that shapes the soul of Changsha</p>
+    </div>
+  </a>
+
+  <a href="nature.html" class="card">
+    <img src="assets/3.webp" alt="Yuelu Mountain">
+    <div class="card-info">
+      <h4>Yuelu Mountain</h4>
+      <p>The green heart of the Xiang River</p>
+    </div>
+  </a>
+</div>
+</div>
+</section>
+
+<!-- ========== Pick the Place ========== -->
+<section class="pick-section">
+  <p class="eyebrow">The most popular attractions in 2026</p>
+  <h2>Pick the Place</h2>
+
+  <div class="pick-filters">
+    <div class="tags">
+      <span class="tag active">Famous</span>
+      <span class="tag">Point of view</span>
+      <span class="tag">Style</span>
+    </div>
+    <button class="back-btn">Search</button>
+  </div>
+
+  <div class="place-grid">
+    <div class="place-card">
+      <img src="assets/4.webp" alt="Gong Tower">
+      <div class="place-info">
+        <div class="title-row">
+          <h4>Gong Tower</h4>
+          <span class="rating">★ 4.5</span>
+        </div>
+        <p class="subtitle">Historical Site</p>
+        <div class="meta">
+          <span>1 Day</span>
+          <span>¥ 50</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="place-card">
+      <img src="assets/5.webp" alt="Zhengzhou Park">
+      <div class="place-info">
+        <div class="title-row">
+          <h4>Zhengzhou Park</h4>
+          <span class="rating">★ 4.8</span>
+        </div>
+        <p class="subtitle">Nature Park</p>
+        <div class="meta">
+          <span>1 Day</span>
+          <span>¥ 30</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="place-card">
+      <img src="assets/6.webp" alt="Changsha">
+      <div class="place-info">
+        <div class="title-row">
+          <h4>Changsha</h4>
+          <span class="rating">★ 4.6</span>
+        </div>
+        <p class="subtitle">City View</p>
+        <div class="meta">
+          <span>1 Day</span>
+          <span>¥ 0</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 底部三个入口 ========== -->
+<div class="bottom-entries">
+  <a href="strategy.html" class="entry">
+    <div class="icon">◎</div>
+    <span>O&A Junkieson</span>
+  </a>
+  <a href="strategy.html" class="entry">
+    <div class="icon">→</div>
+    <span>Best routes, tips</span>
+  </a>
+  <a href="strategy.html" class="entry">
+    <div class="icon">◎</div>
+    <span>Food and Accommodation</span>
+  </a>
+</div>
+
+<script src="search-data.js"></script>
+<script>
+function searchSite() {
+  const keyword = document.getElementById('searchInput').value.trim().toLowerCase();
+  const resultsBox = document.getElementById('searchResults');
+  resultsBox.innerHTML = '';
+
+  if (!keyword) {
+    resultsBox.style.display = 'none';
+    return;
+  }
+
+  const results = siteData.filter(page =>
+    page.title.toLowerCase().includes(keyword) ||
+    page.content.toLowerCase().includes(keyword)
+  );
+
+  if (results.length === 0) {
+    resultsBox.innerHTML = '<div class="result-item">No results found</div>';
+  } else {
+    results.forEach(page => {
+      const div = document.createElement('div');
+      div.className = 'result-item';
+      div.innerHTML = `<a href="${page.url}">${page.title}</a>`;
+      resultsBox.appendChild(div);
+    });
+  }
+
+  resultsBox.style.display = 'block';
+}
+
+// 回车搜索
+document.getElementById('searchInput').addEventListener('keypress', function(e) {
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    searchSite();
+  }
+});
+
+// 点空白隐藏
+document.addEventListener('click', function(e) {
+  const box = document.getElementById('searchResults');
+  const searchBox = document.querySelector('.search-box');
+  if (box && searchBox && !searchBox.contains(e.target)) {
+    box.style.display = 'none';
+  }
+});
+</script>
+</body>
+</html>

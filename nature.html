@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nature | Orange Isle</title>
+<link href="https://fonts.font.im/css?family=Roboto+Slab" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-enter">
+
+<!-- ========== 顶部导航 ========== -->
+<header class="navbar">
+  <div class="logo">
+    <span></span> A Guide to Orange Isle Changsha
+  </div>
+  <!-- 搜索栏 -->
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search...">
+    <button type="button" onclick="searchSite()">🔍</button>
+    <div id="searchResults" class="search-results"></div>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="landscape.html">Landscape</a>
+    <a href="nature.html" class="active">Nature</a>
+    <a href="strategy.html">Strategy</a>
+    <a href="contact.html">Contact us</a>
+  </nav>
+</header>
+
+<!-- ========== Hero 区域 ========== -->
+<section class="nature-hero">
+  <div class="hero-content">
+    <h1>Orange Isle Nature</h1>
+    <p>
+      From flowers and birds to stone monuments and statues, the natural beauty and cultural heritage of Orange Isle blend together, telling the unique story by the Xiang River.
+    </p>
+  </div>
+</section>
+
+<!-- ========== 正文内容 ========== -->
+<main class="nature-content">
+
+  <!-- 第一节：河风与树枝 -->
+<div class="text-img-row">
+  <div class="text-col">
+    <p>
+      The river breeze drifts by, and the branches along the shore sway gently in the wind, softly reaching toward the Xiang River. The clear water flows slowly, reflecting the layers of greenery on the land. In this interplay of movement and stillness lies the unique tenderness and serenity of Orange Isle.
+    </p>
+
+    <!-- 绿色大字 -->
+    <h3 class="green-quote">
+      To find men truly great and noble-hearted, we must look here in the present.
+    </h3>
+  </div>
+  <div class="img-col">
+    <img src="assets/19.webp" alt="Tree by the river">
+  </div>
+</div>
+
+  <!-- 第二节：指点江山石碑 + 凉亭 -->
+  <div class="text-img-row" id="zhidianjianshan">
+    <div class="text-col">
+      <p>
+        The "Pointing to the Land" stone tablet stands in front of Wangjiang Pavilion on Orange Isle. Engraved with the great man's own calligraphy of the four characters "Pointing to the Land", it is taken from the famous line "Pointing to the Land, Stirring Words" in the poem Qin Yuan Chun · Changsha.
+      </p>
+    </div>
+    <div class="text-col">
+      <p>
+        The tablet was erected to commemorate the great man's youthful days, when he often came to Orange Isle with friends to discuss current affairs and seek the truth of national salvation. Beside the tablet stands a venerable tree over 180 years old, and the spot also offers a fine view of the Xiang River and the scenery of Orange Isle.
+      </p>
+    </div>
+  </div>
+
+  <!-- 石碑大图 -->
+  <div class="full-img">
+    <img src="assets/20.webp" alt="Stone Tablet">
+  </div>
+
+  <!-- 第三节：桂花与桂花香 -->
+  <div class="card-quote-row" id="guiyuan">
+    <div class="quote-card">
+      One tree in bloom, a courtyard of autumn.
+    </div>
+    <div class="text-col">
+      <p>
+        Guiyuan (Osmanthus Garden) on Orange Isle is one of the scenic area's "Four Gardens." It features over 200 osmanthus trees of varieties such as golden osmanthus, silver osmanthus, red osmanthus, and four-season osmanthus, covering about 46 mu.
+      </p>
+    </div>
+  </div>
+
+  <!-- 桂花大图 -->
+  <div class="full-img">
+    <img src="assets/21.webp" alt="Osmanthus Garden">
+  </div>
+
+  <!-- 第四节：红色花环 + 花与雕塑 -->
+  <div class="quote-banner">
+    Red flowers bloom before the statue, bright and still, as if saluting history.
+  </div>
+
+  <div class="text-img-row">
+    <div class="img-col">
+      <img src="assets/22.webp" alt="Sculpture">
+    </div>
+    <div class="text-col">
+      <p>
+        Framed by green trees and red blossoms, the statue of the young great man stands quietly beneath the blue sky, solemn and serene.
+      </p>
+    </div>
+  </div>
+
+  <!-- 第五节：鸟与花 -->
+<div class="text-img-row">
+  <div class="img-col">
+    <img src="assets/23.webp" alt="Bird on flowers">
+  </div>
+  <div class="text-col">
+    <p>
+      A long-tailed bird rests on the petal-strewn grass. Its black, white, gray, and blue plumage contrasting beautifully with the pink petals.
+    </p>
+  </div>
+</div>
+
+  <!-- 第六节：结尾诗 + 远景 -->
+  <div class="ending">
+    <p class="ending-text">
+      So rich and beautiful is this land, that countless heroes have bowed in admiration.
+    </p>
+    <div class="full-img">
+      <img src="assets/24.webp" alt="Sunset over the river">
+    </div>
+  </div>
+
+</main>
+
+<script src="search-data.js"></script>
+<script>
+function searchSite() {
+  const keyword = document.getElementById('searchInput').value.trim().toLowerCase();
+  const resultsBox = document.getElementById('searchResults');
+  resultsBox.innerHTML = '';
+
+  if (!keyword) {
+    resultsBox.style.display = 'none';
+    return;
+  }
+
+  const results = siteData.filter(page =>
+    page.title.toLowerCase().includes(keyword) ||
+    page.content.toLowerCase().includes(keyword)
+  );
+
+  if (results.length === 0) {
+    resultsBox.innerHTML = '<div class="result-item">No results found</div>';
+  } else {
+    results.forEach(page => {
+      const div = document.createElement('div');
+      div.className = 'result-item';
+      div.innerHTML = `<a href="${page.url}">${page.title}</a>`;
+      resultsBox.appendChild(div);
+    });
+  }
+
+  resultsBox.style.display = 'block';
+}
+
+// 回车搜索
+document.getElementById('searchInput').addEventListener('keypress', function(e) {
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    searchSite();
+  }
+});
+
+// 点空白隐藏
+document.addEventListener('click', function(e) {
+  const box = document.getElementById('searchResults');
+  const searchBox = document.querySelector('.search-box');
+  if (box && searchBox && !searchBox.contains(e.target)) {
+    box.style.display = 'none';
+  }
+});
+</script>
+</body>
+</html>
