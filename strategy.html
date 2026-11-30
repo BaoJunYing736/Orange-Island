@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strategy | A Guide to Orange Isle Changsha</title>
+  <link href="https://fonts.font.im/css?family=Roboto+Slab" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-enter strategy-page-body">
+
+<!-- ========== 顶部导航 ========== -->
+<header class="navbar">
+  <div class="logo">
+    <span></span> A Guide to Orange Isle Changsha
+  </div>
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search...">
+    <button type="button" onclick="searchSite()">🔍</button>
+    <div id="searchResults" class="search-results"></div>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="landscape.html">Landscape</a>
+    <a href="nature.html">Nature</a>
+    <a href="strategy.html" class="active">Strategy</a>
+    <a href="contact.html">Contact us</a>
+  </nav>
+</header>
+
+<!-- ========== Hero 区域 ========== -->
+<section class="strategy-hero">
+  <div class="hero-bg-text">STRATEGY</div>
+  <div class="hero-content">
+    <span class="badge">Travel Planning</span>
+    <h1>Master Your Journey<br>in Orange Isle</h1>
+    <p>Discover the perfect itinerary, insider tips, and local flavors to make your trip unforgettable.</p>
+  </div>
+</section>
+
+<!-- ========== 板块 1: Best Routes ========== -->
+<section class="strategy-section" id="best-routes">
+  <div class="section-header">
+    <div class="header-left">
+      <span class="eyebrow">What We Provide</span>
+      <h2>Years Of Trusted Travel<br>Routes & Experiences</h2>
+    </div>
+    <div class="header-desc">
+      <p>We combine seamless travel planning with a personalized itinerary. Every detail is handled with precision, from the moment you arrive until you depart.</p>
+    </div>
+  </div>
+
+  <!-- Bento Grid 便当盒排版 -->
+  <div class="bento-grid">
+    <!-- 左侧大黑卡 -->
+    <div class="bento-card dark-card">
+      <div class="icon">◎</div>
+      <h3>Choose Your Route</h3>
+      <p>Pick from curated paths that guide you through the most scenic spots of the isle.</p>
+    </div>
+    
+    <!-- 中间大图卡 -->
+    <div class="bento-card image-card" style="background-image: url('assets/1.webp');">
+      <div class="overlay"></div>
+      <div class="card-content-bottom">
+        <h3>Classic Half-Day Walk</h3>
+        <p>A relaxing stroll perfect for first-time visitors.</p>
+      </div>
+    </div>
+
+    <!-- 右侧上下两小卡 -->
+    <div class="bento-col">
+      <div class="bento-card white-card">
+        <div class="icon">⚡</div>
+        <h3>Instant Access</h3>
+        <p>Download the offline map directly to your phone.</p>
+      </div>
+      <div class="bento-card white-card">
+        <div class="icon">🛡️</div>
+        <h3>Travel with Confidence</h3>
+        <p>Updated real-time info on ferry schedules and park rules.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 板块 2: Q&A / Tips (滑动轮播) ========== -->
+<section class="strategy-section alt-bg" id="tips">
+  <div class="center-header">
+    <span class="badge">Insider Tips</span>
+    <h2>Designed For Your<br>Perfect Trip</h2>
+  </div>
+
+  <!-- 选项卡 -->
+  <div class="filter-tabs" id="filterTabs">
+    <span class="tab active" data-index="0">Transportation</span>
+    <span class="tab" data-index="1">Best Time</span>
+    <span class="tab" data-index="2">Photography</span>
+  </div>
+
+  <!-- 滑动容器 -->
+  <div class="slider-container">
+    <div class="slider-track" id="sliderTrack">
+      
+      <!-- 第 1 页：Transportation -->
+      <div class="slide-item equal-grid">
+        <!-- 图1 -->
+        <div class="review-card">
+          <img src="assets/2.webp" alt="Transportation" class="equal-img">
+          <div class="review-overlay">
+            <div class="review-content">
+              <p class="review-text">"Take Metro Line 2 directly to the Orange Isle station for the easiest access."</p>
+            </div>
+          </div>
+        </div>
+        <!-- 图2 -->
+        <div class="review-card">
+          <img src="assets/3.webp" alt="Best Time" class="equal-img">
+        </div>
+        <!-- 图3 -->
+        <div class="review-card">
+          <img src="assets/4.webp" alt="Photo Spots" class="equal-img">
+        </div>
+      </div>
+
+      <!-- 第 2 页：Best Time -->
+      <div class="slide-item equal-grid">
+        <div class="review-card">
+          <img src="assets/5.webp" alt="Best Time" class="equal-img">
+          <div class="review-overlay">
+            <div class="review-content">
+              <p class="review-text">"Autumn offers the best weather and the beautiful sight of ripening oranges."</p>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <img src="assets/6.webp" alt="Autumn" class="equal-img">
+        </div>
+        <div class="review-card">
+          <img src="assets/7.webp" alt="Spring" class="equal-img">
+        </div>
+      </div>
+
+      <!-- 第 3 页：Photography -->
+      <div class="slide-item equal-grid">
+        <div class="review-card">
+          <img src="assets/8.webp" alt="Photography" class="equal-img">
+          <div class="review-overlay">
+            <div class="review-content">
+              <p class="review-text">"Don't miss the statue from the riverbank at sunset for the golden hour glow."</p>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <img src="assets/9.webp" alt="Sunset" class="equal-img">
+        </div>
+        <div class="review-card">
+          <img src="assets/10.webp" alt="Statue" class="equal-img">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== 板块 3: Food & Stay ========== -->
+<section class="strategy-section" id="food-stay">
+  <div class="section-header">
+    <div class="header-left">
+      <h2>Real Flavors from<br>Changsha</h2>
+    </div>
+    <div class="header-desc">
+      <p>See how travelers enjoy local food and find the best accommodation nearby.</p>
+    </div>
+  </div>
+
+  <!-- 错落画廊网格 -->
+  <div class="gallery-grid">
+    <!-- 左侧高图 -->
+    <div class="gallery-item tall">
+      <img src="assets/11.webp" alt="Local Delicacies">
+      <div class="gallery-text">
+        <h4>Local Delicacies</h4>
+        <p>Stinky tofu and rice noodles you must try.</p>
+      </div>
+    </div>
+    
+    <!-- 右上方小图 -->
+    <div class="gallery-item">
+      <img src="assets/12.webp" alt="Hotel">
+    </div>
+    
+    <!-- 右下方宽图 -->
+    <div class="gallery-item wide">
+      <img src="assets/13.webp" alt="Stay">
+      <div class="gallery-text">
+        <h4>Riverside Hotels</h4>
+        <p>Wake up to the view of the Xiang River.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 板块 4: Q&A (卡片网格版) ========== -->
+<section class="strategy-section alt-bg" id="qa">
+  <div class="center-header">
+    <span class="badge">Help Center</span>
+    <h2>Frequently Asked<br>Questions</h2>
+    <p class="qa-desc">Everything you need to know before visiting Orange Isle. Can't find an answer? Feel free to contact us.</p>
+  </div>
+
+  <!-- 卡片网格容器 -->
+  <div class="qa-grid">
+    
+    <!-- 卡片 1 -->
+    <div class="qa-card">
+      <div class="qa-card-header">
+        <h4>Do I need to buy tickets to enter the island?</h4>
+        <span class="qa-icon">+</span>
+      </div>
+      <div class="qa-card-body">
+        <p>No, the island itself is free to enter. However, some specific attractions or sightseeing buses may charge a fee.</p>
+      </div>
+    </div>
+
+    <!-- 卡片 2 -->
+    <div class="qa-card">
+      <div class="qa-card-header">
+        <h4>What is the best way to get around?</h4>
+        <span class="qa-icon">+</span>
+      </div>
+      <div class="qa-card-body">
+        <p>You can walk, rent a bicycle, or take the sightseeing bus. The island is quite large, so taking the bus is a popular choice.</p>
+      </div>
+    </div>
+
+    <!-- 卡片 3 -->
+    <div class="qa-card">
+      <div class="qa-card-header">
+        <h4>Are there restaurants on the island?</h4>
+        <span class="qa-icon">+</span>
+      </div>
+      <div class="qa-card-body">
+        <p>Yes, there are several restaurants and snack stalls offering local Changsha delicacies, especially around the main entrance.</p>
+      </div>
+    </div>
+
+    <!-- 卡片 4 -->
+    <div class="qa-card">
+      <div class="qa-card-header">
+        <h4>What is the best time to visit?</h4>
+        <span class="qa-icon">+</span>
+      </div>
+      <div class="qa-card-body">
+        <p>Autumn (September to November) is highly recommended. The weather is cool, and you can see the beautiful ripening oranges.</p>
+      </div>
+    </div>
+
+    <!-- 卡片 5 -->
+    <div class="qa-card">
+      <div class="qa-card-header">
+        <h4>Is it suitable for children and the elderly?</h4>
+        <span class="qa-icon">+</span>
+      </div>
+      <div class="qa-card-body">
+        <p>Absolutely. The paths are mostly flat. You can also take the sightseeing bus to save energy if traveling with family.</p>
+      </div>
+    </div>
+
+    <!-- 卡片 6 -->
+    <div class="qa-card">
+      <div class="qa-card-header">
+        <h4>Are pets allowed on Orange Isle?</h4>
+        <span class="qa-icon">+</span>
+      </div>
+      <div class="qa-card-body">
+        <p>Pets are generally not allowed on the island for safety and environmental reasons, except for certified guide dogs.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    
+    // 1. 顶部滑块切换逻辑
+    const track = document.getElementById('sliderTrack');
+    const tabs = document.querySelectorAll('.filter-tabs .tab');
+    if (track && tabs.length > 0) {
+      tabs.forEach((tab, index) => {
+        tab.addEventListener('click', function() {
+          tabs.forEach(t => t.classList.remove('active'));
+          this.classList.add('active');
+          track.style.transform = `translateX(-${index * 100}%)`;
+        });
+      });
+    }
+
+    // 2. Q&A 卡片点击逻辑 (暴力排他版，绝对生效)
+    const qaCards = document.querySelectorAll('.qa-card');
+    qaCards.forEach(card => {
+      const header = card.querySelector('.qa-card-header');
+      header.addEventListener('click', function() {
+        // 如果当前是打开的，就关闭；如果是关闭的，就先全关，再打开当前这个
+        const isOpen = card.classList.contains('active');
+        qaCards.forEach(c => c.classList.remove('active'));
+        if (!isOpen) {
+          card.classList.add('active');
+        }
+      });
+    });
+
+  });
+</script>

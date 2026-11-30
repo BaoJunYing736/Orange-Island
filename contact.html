@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | A Guide to Orange Isle Changsha</title>
+  <link href="https://fonts.font.im/css?family=Roboto+Slab" rel="stylesheet">
+  
+  <!-- 引入全局样式 -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- 内联排版样式，确保页面排版绝对正常 -->
+  <style>
+    .contact-page-body { background-color: #f7f5f2; }
+    
+    .contact-hero { padding: 180px 60px 60px; max-width: 1280px; margin: 0 auto; }
+    .contact-header { text-align: center; margin-bottom: 60px; }
+    .contact-header h1 { font-family: Georgia, serif; font-size: clamp(2.5rem, 5vw, 4rem); color: #2c2c2c; line-height: 1.2; margin: 20px 0; }
+    .contact-header p { color: #666; font-size: 15px; max-width: 600px; margin: 0 auto; line-height: 1.7; }
+    
+    .contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 60px; align-items: start; }
+    
+    .contact-info { display: flex; flex-direction: column; gap: 30px; padding-top: 20px; }
+    .info-item { background: #fff; padding: 24px; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.03); border-left: 3px solid #70c7f6; }
+    .info-item h4 { font-family: Georgia, serif; font-size: 1.1rem; color: #2c2c2c; margin-bottom: 8px; }
+    .info-item p { font-size: 14px; color: #666; line-height: 1.6; }
+    
+    .contact-form-card { background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 10px 40px rgba(0,0,0,0.06); }
+    .contact-form-card h3 { font-family: Georgia, serif; font-size: 1.6rem; color: #2c2c2c; margin-bottom: 24px; }
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; font-size: 13px; color: #2c2c2c; margin-bottom: 8px; font-weight: 500; }
+    .form-group input, .form-group textarea { width: 100%; padding: 14px 16px; border: 1px solid #ddd; border-radius: 8px; font-family: inherit; font-size: 14px; color: #2c2c2c; background: #fafafa; transition: all 0.3s ease; outline: none; }
+    .form-group input:focus, .form-group textarea:focus { border-color: #70c7f6; background: #fff; box-shadow: 0 0 0 3px rgba(112, 199, 246, 0.2); }
+    
+    .submit-btn { width: 100%; background: #1a1a1a; color: #fff; padding: 16px; border: none; border-radius: 8px; font-size: 14px; font-weight: 500; cursor: pointer; transition: all 0.3s ease; }
+    .submit-btn:hover { background: #70c7f6; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(112, 199, 246, 0.3); }
+    .submit-btn:disabled { background: #999; cursor: not-allowed; transform: none; box-shadow: none; }
+    
+    .contact-footer-banner { position: relative; margin-top: 80px; background: #1a1a1a; padding: 80px 60px 40px; overflow: hidden; display: flex; justify-content: center; }
+    .banner-text { position: absolute; bottom: -20px; left: 50%; transform: translateX(-50%); font-family: 'Impact', 'Roboto Slab', sans-serif; font-size: 15vw; font-weight: 900; color: rgba(255, 255, 255, 0.1); white-space: nowrap; letter-spacing: 5px; line-height: 1; pointer-events: none; z-index: 0; }
+    .banner-card { position: relative; z-index: 1; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); padding: 40px; border-radius: 16px; text-align: center; max-width: 500px; box-shadow: 0 20px 50px rgba(0,0,0,0.3); }
+    .banner-card h4 { font-family: Georgia, serif; font-size: 1.4rem; color: #1a1a1a; margin-bottom: 10px; }
+    .banner-card p { font-size: 14px; color: #666; margin-bottom: 24px; }
+    
+    @media (max-width: 900px) {
+      .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+      .contact-hero { padding: 140px 24px 40px; }
+      .contact-form-card { padding: 24px; }
+      .contact-footer-banner { padding: 60px 24px 30px; }
+      .banner-card { padding: 30px 20px; }
+    }
+  </style>
+</head>
+
+<body class="page-enter contact-page-body">
+
+<!-- 导航栏 -->
+<header class="navbar">
+  <div class="logo"><span></span> A Guide to Orange Isle Changsha</div>
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search...">
+    <button type="button" onclick="searchSite()">🔍</button>
+    <div id="searchResults" class="search-results"></div>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="landscape.html">Landscape</a>
+    <a href="nature.html">Nature</a>
+    <a href="strategy.html">Strategy</a>
+    <a href="contact.html" class="active">Contact us</a>
+  </nav>
+</header>
+
+<!-- 主内容 -->
+<section class="contact-hero">
+  <div class="contact-header">
+    <span class="badge">Get in Touch</span>
+    <h1>Let's Plan Your<br>Perfect Journey</h1>
+    <p>Whether you have a question about routes, need help with accommodation, or just want to say hello, our local team is ready to assist you.</p>
+  </div>
+
+  <div class="contact-grid">
+    <!-- 左侧信息 -->
+    <div class="contact-info">
+      <div class="info-item"><h4>📍 Our Location</h4><p>Orange Isle Scenic Area,<br>Yuelu District, Changsha, Hunan, China</p></div>
+      <div class="info-item"><h4>✉️ Email Us</h4><p>hello@orangeisle-guide.com<br>support@orangeisle-guide.com</p></div>
+      <div class="info-item"><h4>📞 Call Us</h4><p>+86 (731) 8888-8888<br>Mon-Fri, 9:00 AM - 6:00 PM</p></div>
+    </div>
+
+    <!-- 右侧表单 -->
+    <div class="contact-form-card">
+      <h3>Send a Message</h3>
+      <form action="https://formsubmit.co/16708596@qq.com" method="POST" id="contactForm">
+        
+        <!-- 隐藏验证字段，防止拦截 -->
+        <input type="hidden" name="_captcha" value="false">
+
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-group">
+          <label>Your Message</label>
+          <textarea name="message" rows="4" placeholder="How can we help you?" required></textarea>
+        </div>
+        
+        <!-- 阻止默认跳转 -->
+        <button type="button" id="sendMessageBtn" class="submit-btn">Send Message →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- 底部 Banner -->
+<section class="contact-footer-banner">
+  <div class="banner-text">CONTACT US</div>
+  <div class="banner-card">
+    <h4>Ready to explore Orange Isle?</h4>
+    <p>We are always here to help you make the most of your trip.</p>
+    <a href="index.html" class="back-btn" style="margin: 0;">← Back to Home</a>
+  </div>
+</section>
+
+<!-- 数据源 -->
+<script src="search-data.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  
+  // 搜索逻辑
+  window.searchSite = function() {
+    const keyword = document.getElementById('searchInput').value.trim().toLowerCase();
+    const resultsBox = document.getElementById('searchResults');
+    resultsBox.innerHTML = '';
+    if (!keyword) { resultsBox.style.display = 'none'; return; }
+    if (typeof siteData !== 'undefined') {
+      const results = siteData.filter(page => page.title.toLowerCase().includes(keyword) || page.content.toLowerCase().includes(keyword));
+      if (results.length === 0) { resultsBox.innerHTML = '<div class="result-item">No results found</div>'; } 
+      else { results.forEach(page => { const div = document.createElement('div'); div.className = 'result-item'; div.innerHTML = `<a href="${page.url}">${page.title}</a>`; resultsBox.appendChild(div); }); }
+    }
+    resultsBox.style.display = 'block';
+  };
+
+  const searchInput = document.getElementById('searchInput');
+  if (searchInput) {
+    searchInput.addEventListener('keypress', function(e) { if (e.key === 'Enter') { e.preventDefault(); searchSite(); } });
+  }
+  document.addEventListener('click', function(e) {
+    const box = document.getElementById('searchResults');
+    const searchBox = document.querySelector('.search-box');
+    if (box && searchBox && !searchBox.contains(e.target)) { box.style.display = 'none'; }
+  });
+
+  // 表单无刷新提交（稳定弹窗版）
+  const submitBtn = document.getElementById('sendMessageBtn');
+  const contactForm = document.getElementById('contactForm');
+
+  if (submitBtn && contactForm) {
+    submitBtn.addEventListener('click', function() {
+      // 校验必填项
+      if (!contactForm.checkValidity()) { 
+        contactForm.reportValidity(); 
+        return; 
+      }
+      
+      const originalText = submitBtn.innerHTML;
+      submitBtn.innerHTML = 'Sending...';
+      submitBtn.disabled = true;
+
+      fetch(contactForm.action, {
+        method: 'POST',
+        body: new FormData(contactForm),
+        headers: { 'Accept': 'application/json' }
+      })
+      .then(response => {
+        if (response.ok) {
+          contactForm.reset(); // 清空表单
+          alert('✨ Success! Your message has been sent directly to our inbox.');
+        } else {
+          alert('❌ Oops! Server returned an error.');
+        }
+      })
+      .catch(error => {
+        alert('⚠️ Network error. Please check your connection.');
+      })
+      .finally(() => { 
+        submitBtn.innerHTML = originalText; 
+        submitBtn.disabled = false; 
+      });
+    });
+  }
+});
+</script>
+</body>
+</html>
