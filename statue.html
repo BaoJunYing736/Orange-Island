@@ -4,10 +4,30 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>statue | A Guide to Orange Isle Changsha</title>
+<link href="https://fonts.font.im/css?family=Roboto+Slab" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="page-enter">
 
+<!-- ========== 顶部导航 ========== -->
+<header class="navbar">
+  <div class="logo">
+    <span></span> A Guide to Orange Isle Changsha
+  </div>
+  <!-- 搜索栏 -->
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search...">
+    <button type="button" onclick="searchSite()">🔍</button>
+    <div id="searchResults" class="search-results"></div>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="landscape.html">Landscape</a>
+    <a href="nature.html">Nature</a>
+    <a href="strategy.html">Strategy</a>
+    <a href="contact.html">Contact us</a>
+  </nav>
+</header>
 
 <!-- ========== 雕像详情页 ========== -->
 <section class="statue-page">
@@ -65,8 +85,14 @@
     </div>
   </div>
 
+</section>
 
+<!-- ========== 返回按钮（居中） ========== -->
+<div style="display: flex; justify-content: center; margin: 40px 0;">
   <a href="landscape.html" class="back-btn">← Back to landscape</a>
+</div>
 
+<script src="search-data.js"></script>
+<script src="search.js"></script>
 </body>
 </html>
