@@ -108,7 +108,7 @@ button:hover,
   position: relative;
   height: 100vh;
   min-height: 650px;
-  background: url('assets/hero.webp') center/cover;
+  background: url('https://res.cloudinary.com/fc2ih0vt/image/upload/v1796218817/hero.webp') center/cover;
   display: flex;
   flex-direction: column;
   justify-content: center;
